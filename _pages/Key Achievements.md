@@ -38,18 +38,6 @@ permalink: /key achievements/
 
 **Preventing losses**
 
-• I identified and corrected a recurring error in how a policy endorsement (an add-on to an insurance contract) was applied, preventing substantial losses.
-
----
-
-## ⬛ Investment Competitions (2025)
-
-**McGill International Portfolio Challenge**
-
-- Designed an investment strategy for real institutional challenges and presented it to asset management professionals.
-
-**CNID Investment Challenge**
-
-- Wrote a 10-year investment thesis on a public stock and presented it to portfolio managers.
+- I identified and corrected a recurring error in how a policy endorsement (an add-on to an insurance contract) was applied, preventing substantial losses.
 
 </div>
