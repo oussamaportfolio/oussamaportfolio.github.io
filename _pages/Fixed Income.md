@@ -9,7 +9,7 @@ permalink: /fixed income/
 
 <iframe src="https://drive.google.com/file/d/1y5bs13ahtA7SmPdSbSAYhyaK-kVk4ap7/preview" width="640" height="480" allow="autoplay"></iframe>
 <br>
-Overview
+**Overview**
 
 This project is divided into three interconnected parts:
 
@@ -19,7 +19,7 @@ This project is divided into three interconnected parts:
 
 All calculations, filters, and performance evaluations were performed using advanced Excel models. These included annualized return computations, Sharpe ratios, skewness analysis, and simulation of interest rate shocks to assess optimal trade timing.
 
-Key Findings
+**Key Findings**
 
 - The raw JPY/BRL carry trade produced modest returns (5.92% annually) with high volatility and poor risk-adjusted performance.  
 - A simple macro filter (VIX < 20, inflation < 6%, rate differential > 2%) raised annual returns to 10.8% and improved the Sharpe ratio to 0.75.  
