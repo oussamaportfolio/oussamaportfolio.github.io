@@ -5,18 +5,16 @@ permalink: /key achievements/
 
 <div style="text-align: justify;" markdown="1">
 
-## ⬛ Intact Investment Management – Middle Office Intern (2024)
+## Intact Investment Management 
 
 **Faster trade settlement**
 
 - Settlement is the final exchange of cash for securities. The rules shortened it from two business days after a trade to one (T+2 to T+1).
 - I restructured the settlement databases to meet the tighter deadline for matching (both sides confirming the trade details).
-- Result: reached the 95% compliance target.
 
 **Automating trade submission**
 
-- I helped build an Excel tool that sends trades directly to custodians (firms that hold the securities) for brokers not on CTM, a trade matching platform.
-- Result: lower operational risk and faster processing.
+- I helped build an Excel tool that sends trades directly to custodians (firms that hold the securities) for brokers not on CTM, a trade matching platform. This resulted in lower operational and faster processing. 
 
 ---
 
@@ -25,7 +23,7 @@ permalink: /key achievements/
 **Preparing a new portfolio management system**
 
 - I cleaned and structured data for the new system, and tested it ahead of deployment.
-- I also checked that real estate data was accurate and consistent across iLevel and DealCloud.
+- I also checked that real estate data was accurate and consistent across different systems like iLevel and DealCloud.
 
 ---
 
@@ -34,10 +32,9 @@ permalink: /key achievements/
 **Keeping claims moving during outages**
 
 - I contributed to the design of a VBA program (VBA is Excel's built-in programming language) that automates claims processing when systems are down.
-- Result: critical operations can continue.
 
 **Preventing losses**
 
-- I identified and corrected a recurring error in how a policy endorsement (an add-on to an insurance contract) was applied, preventing substantial losses.
+- I identified and corrected a recurring error in how a ''replacement cost'' policy endorsement (an add-on to an insurance contract) was applied for windshield claims, preventing substantial losses.
 
 </div>
