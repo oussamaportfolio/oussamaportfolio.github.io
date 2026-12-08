@@ -82,7 +82,7 @@ As a new graduate, I’m looking for internships and/or junior levels opportunit
 If you're a recruiter, a mentor, or just someone who wants to connect, reach out!
 
 📩 [oussama.elhadi@hotmail.com](mailto:oussama.elhadi@hotmail.com)  
-📄 [My CV](https://drive.google.com/file/d/1zWtWDjVl8zc0nyatqM6ZPx4XvMWBGaOw/view?usp=drive_link)  
+📄 [My CV](https://drive.google.com/file/d/1VunGboAKcl3KHJgcn1XX8af3-1OIRGtb/view?usp=sharing)  
 🔗 [LinkedIn](https://www.linkedin.com/in/ousselhadi/)  
 📞 438-866-7022
 
