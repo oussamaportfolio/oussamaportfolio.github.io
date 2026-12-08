@@ -18,7 +18,7 @@ permalink: /key achievements/
 
 ---
 
-## ⬛ PSP Investments – Portfolio Management Intern, Real Estate (2025)
+## PSP Investments
 
 **Preparing a new portfolio management system**
 
@@ -27,7 +27,7 @@ permalink: /key achievements/
 
 ---
 
-## ⬛ Intact Insurance – Advisor
+## Intact Insurance – Claims
 
 **Keeping claims moving during outages**
 
