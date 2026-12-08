@@ -29,7 +29,7 @@ Not your typical finance portfolio. I’m not here to impress with buzzwords or 
 My passion for finance isn’t theoretical — it started in the real world. In March 2020, while markets were collapsing, I turned a $2,500 trading account into over $8,000 in roughly 8 days. Was it timing, luck ? Hell yes it was, I'm not pretending to be a genius! But for me, it was a spark.
 </div>
 <div style="text-align: justify;">
-Since then, I’ve kept trading in the background — mostly indices and commodities. After my bachelor and a stunt as a financial advisor, I wanted to learn more about finance. So I went back to school for my graduate degree.
+Since then, I’ve kept trading in the background — mostly indices and commodities. After my bachelor and a stint as a financial advisor, I wanted to learn more about finance. So I went back to school for my graduate degree.
 </div>
 
 ---
@@ -52,6 +52,57 @@ I’m learning everything I can:
 
 <div style="text-align: justify;">
 I’ve also realized that finance is much bigger than just markets and I’m now also exploring roles in corporate finance, investment banking, and beyond. I don’t have one fixed path. I’m open to any opportunity where I can keep learning, take on real responsibility, and grow alongside sharp, motivated people, whether it’s in research, strategy, asset management, or something I haven’t even considered yet
+</div>
+
+---
+
+## Key Achievements
+
+### Faster trade settlement
+*Middle Office Intern, Intact Investment Management (2024)*
+
+<div style="text-align: justify;">
+Settlement is the final exchange of cash for securities. The rules shortened it from two business days after a trade to one (T+2 to T+1). I restructured the settlement databases to meet the tighter deadline for matching (both sides confirming the trade details).
+<br><strong>Result: reached the 95% compliance target.</strong>
+</div>
+
+### Automating trade submission
+*Intact Investment Management*
+
+<div style="text-align: justify;">
+I helped build an Excel tool that sends trades directly to custodians (firms that hold the securities) for brokers not on CTM, a trade matching platform.
+<br><strong>Result: lower operational risk and faster processing.</strong>
+</div>
+
+### Preparing a new portfolio management system
+*Portfolio Management Intern, Real Estate, PSP Investments (2025)*
+
+<div style="text-align: justify;">
+I cleaned and structured data for the new system, and tested it ahead of deployment. I also checked that real estate data was accurate and consistent across iLevel and DealCloud.
+</div>
+
+### Keeping claims moving during outages
+*Advisor, Intact Insurance*
+
+<div style="text-align: justify;">
+I contributed to the design of a VBA program (VBA is Excel's built-in programming language) that automates claims processing when systems are down.
+<br><strong>Result: critical operations can continue.</strong>
+</div>
+
+### Preventing losses
+*Intact Insurance*
+
+<div style="text-align: justify;">
+I identified and corrected a recurring error in how a policy endorsement (an add-on to an insurance contract) was applied, preventing substantial losses.
+</div>
+
+### Investment competitions (2025)
+
+<div style="text-align: justify;">
+<ul>
+  <li><strong>McGill International Portfolio Challenge:</strong> designed an investment strategy for real institutional challenges and presented it to asset management professionals.</li>
+  <li><strong>CNID Investment Challenge:</strong> wrote a 10-year investment thesis on a public stock and presented it to portfolio managers.</li>
+</ul>
 </div>
 
 ---
