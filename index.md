@@ -26,10 +26,10 @@ Not your typical finance portfolio. I’m not here to impress with buzzwords or 
 ## Who am I ? (My personal story)
 
 <div style="text-align: justify;">
-My passion for finance isn’t theoretical — it started in the real world. In March 2020, while markets were collapsing, I turned a $2,500 trading account into over $8,000 in roughly 8 days. Was it timing, luck ? Hell yes it was, I'm not pretending to be a genius! But for me, it was a spark.
+My passion for finance isn’t theoretical. It started in the real world. In March 2020, while markets were collapsing, I turned a $2,500 trading account into over $8,000 in roughly 8 days. Was it timing, luck ? Hell yes it was, I'm not pretending to be a genius! But for me, it was a spark.
 </div>
 <br><div style="text-align: justify;">
-Since then, I’ve kept trading in the background — mostly indices and commodities. After my bachelor and a stint as a financial advisor, I wanted to learn more about finance. So I went back to school for my graduate degree.
+Since then, I’ve kept trading in the background, mostly indices and commodities. After my bachelor and a stint as a financial advisor, I wanted to learn more about finance. So I went back to school for my graduate degree.
 </div>
 
 ---
@@ -41,7 +41,7 @@ I’m a finance student in Montreal trying to break into the finance world. It�
 </div>
 <br>See [CFA credentials](https://credentials.cfainstitute.org/bac09a70-35c6-4d87-aa36-e27cf18d39cb#acc.5faA8k47) and [Exam scores](https://drive.google.com/file/d/1kF1zjifCWS4xEkIPQwWjd2xT3tD48cgx/view?usp=sharing) <br>
 <div style="text-align: justify;">
-I’ve done two internships at two different investment management firms, where I mainly worked on portfolio operations and data analysis. I’ve built models during my graduate. I’ve dug through real investment problems. And I’ve made mistakes — but I'm always willing to learn.
+I’ve done two internships at two different investment management firms, where I mainly worked on portfolio operations and data analysis. I’ve built models during my graduate. I’ve dug through real investment problems. And I’ve made mistakes, but I'm always willing to learn.
 </div>
 <br>
 I’m learning everything I can:
