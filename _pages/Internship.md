@@ -3,7 +3,7 @@ permalink: /internship/
 title: "Internship"
 ---
 
-## ⬛ Internship at PSP Investments – Real Estate, Data, and Institutional Reporting
+## ⬛ Real Estate, Data, and Institutional Reporting
 <iframe src="https://drive.google.com/file/d/1G8dofgi3PFdnHWwdhvx9zkAfBBehrv6A/preview" width="640" height="480"></iframe>
 <br>
 **Overview**  
