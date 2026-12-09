@@ -26,7 +26,7 @@ Not your typical finance portfolio. I’m not here to impress with buzzwords or 
 ## Who am I ? (My personal story)
 
 <div style="text-align: justify;">
-My passion for finance isn’t theoretical. It started in the real world. In March 2020, while markets were collapsing, I turned a $2,500 trading account into over $8,000 in roughly 8 days. Was it timing, luck ? Hell yes it was, I'm not pretending to be a genius! But for me, it was a spark.
+My passion for finance isn’t theoretical. It started in the real world. In March 2020, while markets were collapsing, I jumped in. In about a week, my account had quadrupled. Was it timing, luck ? Hell yes, and I won't pretend otherwise. But for me, that week lit the spark.
 </div>
 
 <div style="text-align: justify;">
